@@ -1,11 +1,4 @@
-![Portfolio Banner](images/banner.jpg)
-# 🚀Nico's Portfolio 🚀 
-Welcome! Here, I document the summary of my projects in Data analysis and Analytics. please feel free to browse into my profile. 
+ML-Project-Repository
 
-### 📖 Contents
-> - Data Engineering
-> - Python Projects
-> - SQL Projectts
+Machine Learning projects folder.
 
-## Data Engineering
-< Under development>
